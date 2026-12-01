@@ -8,7 +8,7 @@ A collection of **9 data analysis case studies** built on the **Sakumaya** digit
 * **Data Visualitzation:** `matplotlib`
 
 ## Dataset 
-* **Dataset Name:** Sakumaya: Bank Digital (FinTech)
+* **Dataset Name:** `Sakumaya: Bank Digital (FinTech)`
 * **Source :** [NgulikData](https://ngulikdata.com/datasets)
 
 ## Case Studies Overview 
