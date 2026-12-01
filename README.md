@@ -14,7 +14,7 @@ A collection of **9 data analysis case studies** built on the **Sakumaya** digit
 ## Case Studies Overview 
 | # | Case Study | Core Focus |
 | :--- | :---- | :--- |
-| 01 | [**Merchant Category Spending**](#1.merchant-categoy-spending) | Transaction count & `amount_idr` (`status == 'success'`), top categories & promo recommendation |
+| 01 | [**Merchant Category Spending**](#1.-merchant-categoy-spending) | Transaction count & `amount_idr` (`status == 'success'`), top categories & promo recommendation |
 | 02 |  |  |
 | 03 |  |  |
 | 04 |  |  |
