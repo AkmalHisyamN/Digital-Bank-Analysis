@@ -7,7 +7,8 @@ A collection of **9 data analysis case studies** built on the **Sakumaya** digit
 * **Data Manipulation & Analysis:** `pandas`, `numpy`
 * **Data Visualitzation:** `matplotlib`
 
-* **Dataset:** Simulated digital bank data
+## Dataset 
+* **Dataset Name:** Sakumaya: Bank Digital (FinTech)
 * **Source :** [NgulikData](https://ngulikdata.com/datasets)
 
 ## Case Studies Overview 
