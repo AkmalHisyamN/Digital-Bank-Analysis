@@ -8,5 +8,14 @@ A collection of **9 data analysis case studies** built on the **Sakumaya** digit
 * **Data Visualitzation:** `matplotlib`
 
 ## Case Studies Overview 
-| # | Case Study | Level | Core Focus |
-| :--- | :--- | :-- | :-- |
+| # | Case Study | Core Focus |
+| :--- | :---- | :--- |
+| 01 | **Merchant Category Spending** | Transaction count & `amount_idr` (`status == 'success'`), top categories & promo recommendation |
+| 02 |  |  |
+| 03 |  |  |
+| 04 |  |  |
+| 05 |  |  |
+| 06 |  |  |
+| 07 |  |  |
+| 08 |  |  |
+| 09 |  |  |
