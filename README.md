@@ -34,10 +34,12 @@ A collection of **9 data analysis case studies** built on the **Sakumaya** digit
 
 ### Transaction Value
 ![Total Value for Each Category](images/total_value.png)
-* `Transfer` accounts for the vast majority of transaction value: Generating IDR 71.019 billion (87,2%) of total value, `transfer` dwarfs all other categories combined, showing a significantly higher average size than everyday merchant payments.
+* `Transfer` accounts for the vast majority of transaction value: Generating IDR 71.019 billion (87,2%) of total transaction value, `transfer` dwarfs all other categories combined, showing a significantly higher average size than everyday merchant payments.
 * `Shopping` (IDR 3.772 billion / 4,6%) and `groceries` (IDR 3.588 billion / 4,4%) rank second and third, together representing 9% of total volume and the bulk of merchant related spending.
 * Routine and specialty categories each contributes under 1%: `bills` (IDR 641 million / 0,8%), `transport` (IDR 598 million / 0,7%), `entertainment` (IDR 577 million / 0,7%), `food_delivery` (IDR 431 million / 0,5%), `health` (IDR 431 million / 0,5%) and `education` (IDR 428 million / 0,5%) make up smaller, relatively even shares of total value.
 
 ### Highest 3 Category Value
 ![Highest 3 Category Value](images/highest_3_value.png)
-test
+* Transfer: Accounts for IDR 67.777 billion, far exceeding `Salary` at IDR 3.241 billion, indicating that general fund transfers drive the bulk of transaction value in this category.
+* Shopping: Spending is fairly balanced across major online and apparel merchants, led by `Uniqlo` (IDR 716 million) and `Tokopedia` (IDR 673 million) followed closely by `Blibli` (IDR 641 million), `Shopee` (IDR 628 million), `Lazada` (IDR 611 million), and `Zalora` (IDR 503 million).
+* Groceries: `Indomaret` (IDR 678 million) ranks highest, followed by `Lotte Mart` (IDR 619 million), `Hypermart` (IDR 607 million), `Superindo` (IDR 595 million), `Transmart` (IDR 575 million), and `Alfamart` (IDR 515 million), showing steady distribution across convenience and supermarket formats.
