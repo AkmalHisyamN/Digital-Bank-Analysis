@@ -25,6 +25,7 @@ A collection of **9 data analysis case studies** built on the **Sakumaya** digit
 | 09 |  |  |
 
 ### **1. Merchant Category Spending**
+#### Total Transaction
 ![Total Transaction for Each Category](images/total_transaction.png)
 * `Transfer` dominates transaction volume: Accounting for 4.103 transactions (41,9%), `transfer` is nearly four times higher than the second place category, indiicating that moving funds between accounts is a core daily activity.
 * Groceries and retail sit in the upper-middle tier: `groceries` (1.072 transactions / 10,9%) and `shopping` (1.071 transactions / 10,9%) follow closely behind, reflecting regular spending on everyday essentials and retail.
