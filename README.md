@@ -25,4 +25,4 @@ A collection of **9 data analysis case studies** built on the **Sakumaya** digit
 | 09 |  |  |
 
 ### **1. Merchant Category Spending**
-![Total Transaction for Each Category](images/Total_Value.png)
+![Total Transaction for Each Category](images/Total-Value.png)
