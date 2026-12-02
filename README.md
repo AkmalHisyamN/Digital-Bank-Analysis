@@ -40,3 +40,4 @@ A collection of **9 data analysis case studies** built on the **Sakumaya** digit
 
 ### Highest 3 Category Value
 ![Highest 3 Category Value](images/highest_3_value.png)
+test
