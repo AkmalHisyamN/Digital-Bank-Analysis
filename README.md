@@ -34,3 +34,6 @@ A collection of **9 data analysis case studies** built on the **Sakumaya** digit
 
 ### Transaction Value
 ![Total Value for Each Category](images/total_value.png)
+* `Transfer` accounts for the vast majority of transaction value: Generating IDR 71.019 billion (87,2%) of total value, `transfer` dwarfs all other categories combined, showing a significantly higher average size than everyday merchant payments.
+* `Shopping` (IDR 3.772 billion / 4,6%) and `groceries` (IDR 3.588 billion / 4,4%) rank second and third, together representing 9% of total volume and the bulk of merchant related spending.
+* Routine and specialty categories each contributes under 1%: `bills` (IDR 641 million / 0,8%), `transport` (IDR 598 million / 0,7%), `entertainment` (IDR 577 million / 0,7%), `food_delivery` (IDR 431 million / 0,5%), `health` (IDR 431 million / 0,5%) and `education` (IDR 428 million / 0,5%) make up smaller, relatively even shares of total value.
