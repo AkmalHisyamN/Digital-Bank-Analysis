@@ -39,4 +39,4 @@ A collection of **9 data analysis case studies** built on the **Sakumaya** digit
 * Routine and specialty categories each contributes under 1%: `bills` (IDR 641 million / 0,8%), `transport` (IDR 598 million / 0,7%), `entertainment` (IDR 577 million / 0,7%), `food_delivery` (IDR 431 million / 0,5%), `health` (IDR 431 million / 0,5%) and `education` (IDR 428 million / 0,5%) make up smaller, relatively even shares of total value.
 
 ### Highest 3 Category Value
-![Highest 3 Category Value ]()
+![Highest 3 Category Value](images/highest_3_value.png)
