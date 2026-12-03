@@ -15,7 +15,7 @@ A collection of **9 data analysis case studies** built on the **Sakumaya** digit
 | # | Case Study | Core Focus |
 | :--- | :---- | :--- |
 | 01 | [**Merchant Category Spending**](#1-merchant-category-spending) | Transaction count & `amount_idr` (`status == 'success'`), top categories & promo recommendation |
-| 02 |  |  |
+| 02 | [**Channel Distribution**](#2-channel-distribution) | Transaction volume, share & average amount per channel, success vs. all transactions & uptime priority |
 | 03 |  |  |
 | 04 |  |  |
 | 05 |  |  |
@@ -50,3 +50,5 @@ A collection of **9 data analysis case studies** built on the **Sakumaya** digit
 - **Strategic Recommendations:**
   - **Maintain daily transfer habits:** Avoid general transfer fee increases that may drive customers away, instead, keep everyday transfer low-frictions while exploring tiered perks or value-added features for high volume users.
   - **Target `groceries` & `shopping` for promotional ROI:** Focus cashback or minimum-spend voucher campaigns on top performing merchants (`Indomaret`, `Lotte Mart`, `Uniqlo`, `Tokopedia`) to reinforce existing high frequency and high ticket spending habits.
+ 
+### **2. Channel Distribution**
