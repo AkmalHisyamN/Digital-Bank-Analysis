@@ -16,13 +16,6 @@ A collection of **9 data analysis case studies** built on the **Sakumaya** digit
 | :--- | :---- | :--- |
 | 01 | [**Merchant Category Spending**](#1-merchant-category-spending) | Transaction count & `amount_idr` (`status == 'success'`), top categories & promo recommendation |
 | 02 | [**Channel Distribution**](#2-channel-distribution) | Transaction volume, share & average amount per channel, success vs. all transactions & uptime priority |
-| 03 |  |  |
-| 04 |  |  |
-| 05 |  |  |
-| 06 |  |  |
-| 07 |  |  |
-| 08 |  |  |
-| 09 |  |  |
 
 ### **1. Merchant Category Spending**
 #### Transaction Frequency
