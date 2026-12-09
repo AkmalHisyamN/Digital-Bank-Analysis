@@ -20,20 +20,20 @@ A collection of **data analysis case studies** built on the **Sakumaya** digital
 
 ### **1. Merchant Category Spending**
 #### Transaction Frequency
-![Total Transaction for Each Category](images/total_transaction.png)
+![Total Transaction for Each Category](images/01_total_transaction.png)
 * `Transfer` dominates transaction volume: Accounting for 4.103 transactions (41,9%), `transfer` is nearly four times higher than the second place category, indiicating that moving funds between accounts is a core daily activity.
 * Groceries and retail sit in the upper-middle tier: `groceries` (1.072 transactions / 10,9%) and `shopping` (1.071 transactions / 10,9%) follow closely behind, reflecting regular spending on everyday essentials and retail.
 * Bills, transport, and entertainment form a balanced middle tier: `bills` (791 transactions / 8,1%), `transport` (748 transactions / 7,6%), and `entertainment` (725 transactions / 7,4%) show fairly even volume across routine and leisure needs.
 * Health, food delivery, and education have the lowest volume: `health` (444 transctions / 4,5%), `food_delivery` (423 transactions / 4,3%), and `education` (423 transactions / 4,3%) sit at the bottom of the ranking.
 
 ### Transaction Value
-![Total Value for Each Category](images/total_value.png)
+![Total Value for Each Category](images/01_total_value.png)
 * `Transfer` accounts for the vast majority of transaction value: Generating IDR 71.019 billion (87,2%) of total transaction value, `transfer` dwarfs all other categories combined, showing a significantly higher average size than everyday merchant payments.
 * `Shopping` (IDR 3.772 billion / 4,6%) and `groceries` (IDR 3.588 billion / 4,4%) rank second and third, together representing 9% of total volume and the bulk of merchant related spending.
 * Routine and specialty categories each contributes under 1%: `bills` (IDR 641 million / 0,8%), `transport` (IDR 598 million / 0,7%), `entertainment` (IDR 577 million / 0,7%), `food_delivery` (IDR 431 million / 0,5%), `health` (IDR 431 million / 0,5%) and `education` (IDR 428 million / 0,5%) make up smaller, relatively even shares of total value.
 
 ### Highest 3 Category Value
-![Highest 3 Category Value](images/highest_3_value.png)
+![Highest 3 Category Value](images/01_highest_3_value.png)
 * Transfer: Accounts for IDR 67.777 billion, far exceeding `Salary` at IDR 3.241 billion, indicating that general fund transfers drive the bulk of transaction value in this category.
 * Shopping: Spending is fairly balanced across major online and apparel merchants, led by `Uniqlo` (IDR 716 million) and `Tokopedia` (IDR 673 million) followed closely by `Blibli` (IDR 641 million), `Shopee` (IDR 628 million), `Lazada` (IDR 611 million), and `Zalora` (IDR 503 million).
 * Groceries: `Indomaret` (IDR 678 million) ranks highest, followed by `Lotte Mart` (IDR 619 million), `Hypermart` (IDR 607 million), `Superindo` (IDR 595 million), `Transmart` (IDR 575 million), and `Alfamart` (IDR 515 million), showing steady distribution across convenience and supermarket formats.
