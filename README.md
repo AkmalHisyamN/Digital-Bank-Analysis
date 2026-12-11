@@ -47,7 +47,7 @@ A collection of **data analysis case studies** built on the **Sakumaya** digital
  
 ### **2. Channel Distribution**
 #### Total Transaction
-![Total Transaction](images/total_trx.png)
+![Total Transaction](images/02_total_trx.png)
 
 #### Transaction Value
 ![Average_Median](images/02_avg_median.png)
