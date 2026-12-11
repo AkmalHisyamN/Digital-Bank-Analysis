@@ -46,3 +46,9 @@ A collection of **data analysis case studies** built on the **Sakumaya** digital
   - **Target `groceries` & `shopping` for promotional ROI:** Focus cashback or minimum-spend voucher campaigns on top performing merchants (`Indomaret`, `Lotte Mart`, `Uniqlo`, `Tokopedia`) to reinforce existing high frequency and high ticket spending habits.
  
 ### **2. Channel Distribution**
+#### Total Transaction
+![Total Transaction](images/total_trx.png)
+
+#### Transaction Value
+![Average_Median](images/02_avg_median.png)
+![Percentage_Lost](images/fail_pct_value_lost.png)
