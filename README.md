@@ -51,4 +51,4 @@ A collection of **data analysis case studies** built on the **Sakumaya** digital
 
 #### Transaction Value
 ![Average_Median](images/02_avg_median.png)
-![Percentage_Lost](images/fail_pct_value_lost.png)
+![Percentage_Lost](images/02_fail_pct_value_lost.png)
